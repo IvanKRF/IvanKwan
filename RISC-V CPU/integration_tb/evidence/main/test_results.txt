@@ -1,0 +1,77 @@
+Pipelined CPU with branch prediction and data cache: test results
+
+Branch: main
+Commit tested: e43ac0b
+Date: 2026-12-06
+Command: ./doit.sh in integration_tb
+Tests: tests/top_tb.cpp (4 tests that also print cycle and misprediction counts) and tests/verify.cpp (the 5 provided tests and 9 added by the team)
+
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from PerfTestBench
+[ RUN      ] PerfTestBench.TestAddiBne
+ADDI BNE
+cycles: 771
+mispredicts: 2
+[       OK ] PerfTestBench.TestAddiBne (45 ms)
+[ RUN      ] PerfTestBench.TestPdfGaussian
+Gaussian
+cycles: 155718
+mispredicts: 14
+[       OK ] PerfTestBench.TestPdfGaussian (1148 ms)
+[ RUN      ] PerfTestBench.TestPdfTriangle
+Triangle
+cycles: 396128
+mispredicts: 14
+[       OK ] PerfTestBench.TestPdfTriangle (3266 ms)
+[ RUN      ] PerfTestBench.TestPdfNoisy
+Noisy
+cycles: 257218
+mispredicts: 14
+[       OK ] PerfTestBench.TestPdfNoisy (1964 ms)
+[----------] 4 tests from PerfTestBench (6425 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (6425 ms total)
+[  PASSED  ] 4 tests.
+
+[==========] Running 14 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 14 tests from CpuTestbench
+[ RUN      ] CpuTestbench.TestAddiBne
+[       OK ] CpuTestbench.TestAddiBne (52 ms)
+[ RUN      ] CpuTestbench.TestLiAdd
+[       OK ] CpuTestbench.TestLiAdd (44 ms)
+[ RUN      ] CpuTestbench.TestLbuSb
+[       OK ] CpuTestbench.TestLbuSb (47 ms)
+[ RUN      ] CpuTestbench.TestJalRet
+[       OK ] CpuTestbench.TestJalRet (47 ms)
+[ RUN      ] CpuTestbench.TestPdfGaussian
+[       OK ] CpuTestbench.TestPdfGaussian (1615 ms)
+[ RUN      ] CpuTestbench.TestAluOps
+[       OK ] CpuTestbench.TestAluOps (105 ms)
+[ RUN      ] CpuTestbench.TestPdfNoisy
+[       OK ] CpuTestbench.TestPdfNoisy (2718 ms)
+[ RUN      ] CpuTestbench.TestPdfTriangle
+[       OK ] CpuTestbench.TestPdfTriangle (3786 ms)
+[ RUN      ] CpuTestbench.TestBranches
+asm/7_branches.s: Assembler messages:
+asm/7_branches.s: Warning: end of file in comment; newline inserted
+[       OK ] CpuTestbench.TestBranches (72 ms)
+[ RUN      ] CpuTestbench.TestLoadStore
+[       OK ] CpuTestbench.TestLoadStore (98 ms)
+[ RUN      ] CpuTestbench.TestAuipcJalr
+[       OK ] CpuTestbench.TestAuipcJalr (98 ms)
+[ RUN      ] CpuTestbench.TestForwarding
+asm/10_forwarding.s: Assembler messages:
+asm/10_forwarding.s: Warning: end of file in comment; newline inserted
+[       OK ] CpuTestbench.TestForwarding (67 ms)
+[ RUN      ] CpuTestbench.TestLoadStall
+[       OK ] CpuTestbench.TestLoadStall (44 ms)
+[ RUN      ] CpuTestbench.TestFlush
+[       OK ] CpuTestbench.TestFlush (41 ms)
+[----------] 14 tests from CpuTestbench (8841 ms total)
+
+[----------] Global test environment tear-down
+[==========] 14 tests from 1 test suite ran. (8841 ms total)
+[  PASSED  ] 14 tests.

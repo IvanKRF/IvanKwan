@@ -1,0 +1,30 @@
+obj_dir/
+*.bin
+*.dis
+*.vcd
+*.hex
+!fpga/mem.*.hex
+a.out
+a.out.reloc
+.DS_Store
+
+updated USB-Blaster Driver/
+__MACOSX/
+.DS_Store
+*:Zone.Identifier
+
+# Quartus build outputs
+fpga/quartus/db/
+fpga/quartus/incremental_db/
+fpga/quartus/output_files/
+fpga/quartus/greybox_tmp/
+fpga/quartus/*.qws
+fpga/quartus/*.rpt
+fpga/quartus/*.summary
+fpga/quartus/*.done
+fpga/quartus/*.smsg
+fpga/quartus/*.jdi
+fpga/quartus/*.pin
+fpga/quartus/*.sld
+fpga/quartus/*.qarlog
+fpga/quartus/c5_pin_model_dump.txt

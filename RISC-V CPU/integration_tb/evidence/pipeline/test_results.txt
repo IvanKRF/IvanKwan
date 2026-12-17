@@ -1,0 +1,58 @@
+Pipelined CPU without branch prediction or cache: test results
+
+Branch: pipeline
+Commit tested: 8d01f4a
+Date: 2026-12-09
+Command: ./doit.sh in official_tb
+Tests: tests/top_tb.cpp (4 tests that also print cycle and mispredicted-cycle counts) and tests/verify.cpp (the 5 provided tests and TestAluOps, added by the team)
+F1: ./f1.sh in official_tb (f1_video.mp4): light 1 came on at cycle 9349 and light 8 at cycle 10035 on the Vbuddy screen, one light every 98 cycles
+
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from PerfTestBench
+[ RUN      ] PerfTestBench.TestAddiBne
+ADDI BNE
+cycles: 1277
+mispredicted cycles: 254
+[       OK ] PerfTestBench.TestAddiBne (49 ms)
+[ RUN      ] PerfTestBench.TestPdfGaussian
+Gaussian
+cycles: 187448
+mispredicted cycles: 15879
+[       OK ] PerfTestBench.TestPdfGaussian (789 ms)
+[ RUN      ] PerfTestBench.TestPdfTriangle
+Triangle
+cycles: 475940
+mispredicted cycles: 39920
+[       OK ] PerfTestBench.TestPdfTriangle (1968 ms)
+[ RUN      ] PerfTestBench.TestPdfNoisy
+Noisy
+cycles: 309248
+mispredicted cycles: 26029
+[       OK ] PerfTestBench.TestPdfNoisy (1208 ms)
+[----------] 4 tests from PerfTestBench (4016 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (4016 ms total)
+[  PASSED  ] 4 tests.
+
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from CpuTestbench
+[ RUN      ] CpuTestbench.TestAddiBne
+[       OK ] CpuTestbench.TestAddiBne (66 ms)
+[ RUN      ] CpuTestbench.TestLiAdd
+[       OK ] CpuTestbench.TestLiAdd (63 ms)
+[ RUN      ] CpuTestbench.TestLbuSb
+[       OK ] CpuTestbench.TestLbuSb (80 ms)
+[ RUN      ] CpuTestbench.TestJalRet
+[       OK ] CpuTestbench.TestJalRet (76 ms)
+[ RUN      ] CpuTestbench.TestPdf
+[       OK ] CpuTestbench.TestPdf (3527 ms)
+[ RUN      ] CpuTestbench.TestAluOps
+[       OK ] CpuTestbench.TestAluOps (138 ms)
+[----------] 6 tests from CpuTestbench (3952 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (3952 ms total)
+[  PASSED  ] 6 tests.

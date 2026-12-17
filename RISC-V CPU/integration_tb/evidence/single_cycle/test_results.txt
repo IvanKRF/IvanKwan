@@ -1,0 +1,28 @@
+Single-cycle CPU: test results
+
+Branch: single-cycle
+Commit tested: 7808df3
+Date: 2026-11-29
+Command: ./doit.sh in official_tb (WSL)
+Tests: the 5 provided tests and TestAluOps (added by the team), in tests/verify.cpp
+
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from CpuTestbench
+[ RUN      ] CpuTestbench.TestAddiBne
+[       OK ] CpuTestbench.TestAddiBne (121 ms)
+[ RUN      ] CpuTestbench.TestLiAdd
+[       OK ] CpuTestbench.TestLiAdd (35 ms)
+[ RUN      ] CpuTestbench.TestLbuSb
+[       OK ] CpuTestbench.TestLbuSb (36 ms)
+[ RUN      ] CpuTestbench.TestJalRet
+[       OK ] CpuTestbench.TestJalRet (34 ms)
+[ RUN      ] CpuTestbench.TestPdf
+[       OK ] CpuTestbench.TestPdf (484 ms)
+[ RUN      ] CpuTestbench.TestAluOps
+[       OK ] CpuTestbench.TestAluOps (53 ms)
+[----------] 6 tests from CpuTestbench (765 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (766 ms total)
+[  PASSED  ] 6 tests.

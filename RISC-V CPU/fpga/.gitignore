@@ -1,0 +1,18 @@
+# Generated memory files (see README section 7.8)
+*.hex
+
+# Quartus build outputs
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/greybox_tmp/
+quartus/*.qws
+quartus/*.rpt
+quartus/*.summary
+quartus/*.done
+quartus/*.smsg
+quartus/*.jdi
+quartus/*.pin
+quartus/*.sld
+quartus/*.qarlog
+quartus/c5_pin_model_dump.txt

@@ -1,0 +1,18 @@
+# Normalise all text files to LF in the repo
+* text=auto
+
+# Shell scripts must stay LF, even when checked out on Windows
+*.sh    text eol=lf
+*.py    text eol=lf
+
+# Windows-only scripts keep CRLF
+*.bat   text eol=crlf
+*.ps1   text eol=crlf
+
+# Binary files: never touch line endings or try to diff them
+*.png   binary
+*.jpg   binary
+*.pdf   binary
+*.sof   binary
+*.pof   binary
+*.jic   binary
