@@ -1,4 +1,4 @@
-# IvanGit
+# README
 
 Hello, I'm Ivan Kwan, an Electronic & Information Engineering student. This repo collects my projects, from CPU design in SystemVerilog to systems programming in C. Each folder is a self-contained project with its own README covering the design, how to build it, and what I built.
 
